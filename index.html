@@ -17,12 +17,16 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "HealthAndBeautyBusiness",
+    "@type": ["ExerciseGym", "HealthAndBeautyBusiness"],
+    "@id": "https://vena-mullae.github.io/#business",
     "name": "베나 필라테스 & 번지 문래",
     "alternateName": "Vena Pilates & Bungee Mullae",
     "description": "서울 영등포구 문래동에 위치한 1:1 기구 필라테스(키즈 필라테스, 임산부 필라테스) 및 소그룹 번지 피트니스(키즈 번지, 시니어 번지) 전문 스튜디오",
     "url": "https://vena-mullae.github.io/",
     "telephone": "+82-10-4882-8059",
+    "priceRange": "원데이 클래스 20,000원~50,000원",
+    "currenciesAccepted": "KRW",
+    "paymentAccepted": "신용카드, 현금, 제로페이",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "문래로 33 문래크라운팰리스 102동 지하 1층(B101호)",
@@ -48,7 +52,8 @@
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": "Saturday",
         "opens": "10:00",
-        "closes": "13:00"
+        "closes": "13:00",
+        "description": "격주(2주에 1회) 운영, 방문 전 전화 확인 권장"
       }
     ],
     "aggregateRating": {
@@ -56,11 +61,68 @@
       "ratingValue": "5.0",
       "reviewCount": "132"
     },
+    "areaServed": [
+      { "@type": "Place", "name": "서울 영등포구 문래동" },
+      { "@type": "Place", "name": "서울 영등포구 양평동" },
+      { "@type": "Place", "name": "서울 영등포구 당산동" },
+      { "@type": "Place", "name": "서울 영등포구 도림동" },
+      { "@type": "Place", "name": "서울 영등포구 신도림동" }
+    ],
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "무료 주차(주차타워)", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "유아 놀이방", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "샤워실·파우더룸", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "남/녀 화장실 구분", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "단체 이용 가능", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "반려동물 동반", "value": true }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "베나 필라테스 & 번지 문래 수업",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "1:1 개인 기구 필라테스",
+            "description": "체형·통증·운동 목적에 맞춘 개인 레슨. 키즈 필라테스, 임산부·산전산후 필라테스 포함"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "소그룹 번지 피트니스",
+            "description": "탄성 코드로 체중 부담을 줄여 관절 부담은 낮추고 코어·유산소 효과를 높이는 수업. 키즈 번지, 시니어 번지 포함"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "요가",
+            "description": "호흡·유연성·전신 밸런스를 다루는 요가 수업"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "원데이 체험 수업",
+            "description": "정규 등록 전 체험 수업(사전 예약 필수). 네이버 플레이스 공개 가격 기준 성인·키즈 번지 원데이 30,000원, 모닝 요가 원데이 20,000원, 1:1 필라테스 인트로 50,000원"
+          }
+        }
+      ]
+    },
     "sameAs": [
       "https://blog.naver.com/vena_mullae",
+      "https://m.place.naver.com/place/1304339205",
+      "https://www.youtube.com/@vena_ment",
       "https://www.instagram.com/vena_pilates_bungee",
+      "https://www.daangn.com/kr/local-profile/베나-필라테스-번지-문래-ziu2nxmrbuhb",
       "https://www.google.com/maps/place/?q=place_id:ChIJGSJlGIWffDURJEcr7yUYpEA"
-    ]
+    ],
+    "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJGSJlGIWffDURJEcr7yUYpEA"
   }
   </script>
 

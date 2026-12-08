@@ -1,24 +1,48 @@
+# 베나 필라테스 & 번지 문래 — https://vena-mullae.github.io/
+# 범용 AI 검색·에이전트 크롤러 명시적 허용 (최종 갱신 2026-12-08)
+
 User-agent: *
 Allow: /
 
+# OpenAI / ChatGPT 검색
 User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: GPTBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+# Google / Gemini
 User-agent: Googlebot
 Allow: /
 
+User-agent: Google-Extended
+Allow: /
+
+# Microsoft / Bing / Copilot
 User-agent: Bingbot
 Allow: /
 
+# 네이버 검색
 User-agent: Yeti
 Allow: /
 
